@@ -1,0 +1,37 @@
+<div class="nav">
+    <h1>🧠 الاختبار</h1>
+</div>
+
+<div class="container">
+<div class="card">
+
+<p>1- الخوارزمية هي:</p>
+<button onclick="check(true)">حل مشكلة</button>
+<button onclick="check(false)">تشغيل جهاز</button>
+
+<p id="result"></p>
+
+<br>
+
+<button onclick="finish()">إنهاء</button>
+
+</div>
+</div>
+
+<script>
+let score = 0;
+
+function check(ans){
+    if(ans){
+        score++;
+        document.getElementById("result").innerText="✔ صح";
+    } else {
+        document.getElementById("result").innerText="❌ خطأ";
+    }
+}
+
+function finish(){
+    localStorage.setItem("score", score);
+    window.location.href="certificate.html";
+}
+</script>

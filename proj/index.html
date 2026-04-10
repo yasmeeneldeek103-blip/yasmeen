@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>المنصة التعليمية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Cairo', sans-serif;
+    background:#eca66c;
+    direction:rtl;
+}
+
+.nav{
+    background:#c65505;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    background:#4f46e5;
+    color:white;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#3730a3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="nav">🎓 منصة تعلم الخوارزميات</div>
+
+<div class="container">
+
+<div class="card">
+<h2>مرحبًا بك 👋</h2>
+<p>ابدأ رحلتك في تعلم الخوارزميات</p>
+
+<input id="name" placeholder="اكتب اسمك" style="padding:10px;width:100%;">
+
+<br>
+
+<button onclick="start()">ابدأ</button>
+</div>
+
+</div>
+
+<script>
+function start(){
+    let name = document.getElementById("name").value;
+    if(name===""){
+        alert("اكتب اسمك");
+        return;
+    }
+    localStorage.setItem("studentName", name);
+    window.location.href="lesson.html";
+}
+</script>
+
+</body>
+</html>

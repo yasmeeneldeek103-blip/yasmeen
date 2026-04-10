@@ -1,0 +1,27 @@
+<div class="nav">🏆 الشهادة</div>
+
+<div class="container">
+
+<div class="card" style="text-align:center;border:3px solid gold;">
+
+<h1>شهادة إتمام</h1>
+
+<p>تشهد المنصة أن الطالب</p>
+
+<h2 id="name"></h2>
+
+<p>أتم درس الخوارزميات</p>
+
+<h3>الدرجة: <span id="score"></span></h3>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("name").innerText =
+localStorage.getItem("studentName");
+
+document.getElementById("score").innerText =
+localStorage.getItem("score");
+</script>
